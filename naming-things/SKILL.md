@@ -1,5 +1,6 @@
 ---
 name: naming-things
+license: MIT
 description: >
   Systematic methodology for naming projects, products, tools, skills, features, companies,
   bands, or anything else that needs a name. Based on the Phil Karlton principle that naming
